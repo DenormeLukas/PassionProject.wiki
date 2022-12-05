@@ -17,3 +17,16 @@ I want the game to be _immersive._
 - Original puzzles
 - Ending scene
 - Unique soundtrack/effects
+
+
+**The story:**
+
+Grey is a man living in a broken world. Ever since he was born, he hasn’t seen color. He doesn’t even get the concept of color. The world is all black and white. Colors have dissapeared.
+
+Grey is the chosen one to bring back colors. Bring back the vibrant touch that this world once had.
+
+He has a long journey ahead of him. Going through differrent levels with different obstacles. The further he’s progressed along this journey, the more color that is returning to the world. There is only one small problem. As grey lived in a world without colors, he is not evolved to be able to ‘handle’ color. He can’t touch colors or he dies. 
+
+This is a problem. The further along he is, the less space he has to progess because of the returning colors. 
+
+It also raises the question. Who are you doing this for? If the world ever returns to a vibrant, colorful place. Where will grey go? Is the journey worth it?
