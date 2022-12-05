@@ -1,6 +1,6 @@
 **Research question**
 
-Since this is a _personal_ passion project, I chose myself as a customer. I want to make something that I can be proud of for many years to come.
+Since this is a _personal_ passion project, I chose myself as a customer. I want to learn something I'm interested in and make something that I can be proud of for many years to come.
 
 I've always wanted to _make a game._ Ever since I got in to programming at age 17, I loved the concept of making games. I started DAE but underestimated it by a lot. Now that I am older and have more development experience, I want to give it a try. I want to explore all the possibilities of Game Development. _Finally doing what I always wanted to do._
 
