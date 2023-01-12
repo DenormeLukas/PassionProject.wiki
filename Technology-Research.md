@@ -16,3 +16,20 @@ I prefer experimenting and perfecting one level. This way I can really focus on 
 ## Stylising the game
 
 I love when games have a unique and recognisable style. This is something I want to experiment with as well. Unity has a lot of different shading options and ways to stylise your game. I want to learn these methods and use them effectively 
+
+
+# Research
+
+## Cross-platform
+
+I want my game to work on a laptop/desktop and mobile. I use an iPhone so I have to find a way to test this without a developer account.
+
+[Source cross-platform](https://betterprogramming.pub/test-your-unity-game-on-an-ios-device-without-a-developer-account-ac256fb00a1)
+
+The above article explains how to do that.
+
+
+
+
+
+
