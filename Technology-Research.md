@@ -29,6 +29,10 @@ I want my game to work on a laptop/desktop and mobile. I use an iPhone so I have
 The above article explains how to do that.
 
 
+Controls are obviously different on mobile and desktop. I can't test these yet. (Developer Account Problem)
+
+
+
 
 
 
