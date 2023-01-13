@@ -6,3 +6,5 @@ Op donderdag wil ik voornamelijk research doen naar het cross-platform gedeelte.
 
 Vrijdag wil ik me dan voornamelijk inzetten op speciale functies die ik kan gebruiken. Kan ik gebruik maken van bepaalde shaders? Color blending? Unieke controls? Kan ik een techniek gebruiken als mechanic? Bv. het veranderen van kleuren om de puzzel op te lossen.
 Dit zijn allemaal vragen die ik graag opgelost krijg voor het weekend. Ik hoop ook dat dit onderzoek mij helpt in de zoektocht naar een unieke game.
+
+De planning voor volgende week volgt op zondag.
