@@ -43,7 +43,22 @@ I tested this with basic movement controls and made it work with a little demo.
 
 As said, the game needed some original idea. A mechanic that stands out from other games. The basic idea of playing with color is nice but I need to find a way to make this more interactive? 
 
+I found an article with 5 tips on how to come up with such a mechanic.
 
+[Article](https://www.masterclass.com/articles/will-wrights-tips-for-writing-game-mechanics)
 
+1. Work backwards.
 
+I will go more in depth on what I think is the most helpful tip.
+Think of the feeling and experience you want the player to have. Work backwards trying to find a mechanic that might reach that goal.
+
+I want my game to become harder the further you progress. I wanted to do this by adding color along the way which limits the possibilities of the player as the player is not able to touch color. This is unique but requires no interaction from the player. I could implement a puzzle-like style to overcome the colors. Pushing things on top of color? Painting them black and white again (limited?).
+
+It's also a possibility to change the concept a little bit. What if instead of unlocking 'a' color, you unlock 'one' color. This color can than change during the game. For example, you have unlocked one color. In the next level one color will be shown but it is possible for the player to change which color is being shown. Later in the game when you unlock two colors, you can switch between which two colors are shown. This way it gives the player more control about the level and creates countless possibilities for puzzles.
+
+Another possibility is to play with brightness of the screen. When the screen brightness is turned down or even off, colors go away, as your screen turns towards black. This way the player can touch certain objects as they aren't color at that moment.
+
+I like this second idea a lot. So I decided to research the possibilities. 
+
+[Forum post](https://stackoverflow.com/questions/596216/formula-to-determine-perceived-brightness-of-rgb-color)
 
