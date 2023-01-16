@@ -7,4 +7,10 @@ Op donderdag wil ik voornamelijk research doen naar het cross-platform gedeelte.
 Vrijdag wil ik me dan voornamelijk inzetten op speciale functies die ik kan gebruiken. Kan ik gebruik maken van bepaalde shaders? Color blending? Unieke controls? Kan ik een techniek gebruiken als mechanic? Bv. het veranderen van kleuren om de puzzel op te lossen.
 Dit zijn allemaal vragen die ik graag opgelost krijg voor het weekend. Ik hoop ook dat dit onderzoek mij helpt in de zoektocht naar een unieke game.
 
-_De planning voor volgende week volgt op zondag._
+Week 2 (16/01 - 21/01)
+
+Maandag staat in het teken van onderzoek doen naar een unieke mechanic. Ik ben hier vorige week vrijdag niet in geslaagd. Het vinden hiervan lijkt moeilijker dan verwacht.
+
+Dinsdag wil ik me inzetten in basic level design. Ik wil me verdiepen in de verschillende manieren om dit te doen en hiermee te experimenteren. De mechanic die ik maandag vind zou ook een invloed hebben op de manier waarop levels gedesigned worden. Indien er tijd over is zou ik ook graag experimenten doen rondom de looks van de game/level design.
+
+Woensdag wil ik verder inzetten op het combineren van mobile en PC. Ik heb hiervoor al een basic werkende demo. De bedoeling is dan om mijn progress in de game op desktop, over te zetten naar mobile en optimaal gebruik maken van de verschillende mogelijkheden die mobile biedt ten opzichte van desktop.
