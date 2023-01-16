@@ -58,7 +58,11 @@ It's also a possibility to change the concept a little bit. What if instead of u
 
 Another possibility is to play with brightness of the screen. When the screen brightness is turned down or even off, colors go away, as your screen turns towards black. This way the player can touch certain objects as they aren't color at that moment.
 
+Another possibility is the concept of "acquiring" colors. When the player unlocks the color blue, the next level will have some blue elements, like water. Once this level is completed, the player is still not able to touch those colors but he can use them. For example. He can use a blue beam to put out fires, grow trees, etc.
+
 I like this second idea a lot. So I decided to research the possibilities. 
 
 [Forum post](https://stackoverflow.com/questions/596216/formula-to-determine-perceived-brightness-of-rgb-color)
+
+
 
