@@ -64,5 +64,9 @@ I like this second idea a lot. So I decided to research the possibilities.
 
 [Forum post](https://stackoverflow.com/questions/596216/formula-to-determine-perceived-brightness-of-rgb-color)
 
+unfortunately it is not possible to acces brightness changes from the hardware. I won't be able to implement this in my game.
+
+I also liked the last idea  lot. "Acquiring" colors and using them in puzzles later.
+
 
 
