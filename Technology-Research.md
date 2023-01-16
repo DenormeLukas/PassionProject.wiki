@@ -41,6 +41,8 @@ I tested this with basic movement controls and made it work with a little demo.
 
 ## Unique Mechanic
 
+As said, the game needed some original idea. A mechanic that stands out from other games. The basic idea of playing with color is nice but I need to find a way to make this more interactive? 
+
 
 
 
