@@ -29,9 +29,17 @@ I want my game to work on a laptop/desktop and mobile. I use an iPhone so I have
 The above article explains how to do that.
 
 
-Controls are obviously different on mobile and desktop. I can't test these yet. (Developer Account Problem)
+Controls are obviously different on mobile and desktop.
+To fix this problem I used this forum post as a source.
+
+[Forum Post](https://answers.unity.com/questions/972368/create-only-script-to-control-my-2d-person-in-pc-a.html)
+
+In this forum post they use conditional compilation. Which is a way of writing your script. The code it uses changes based on the build settings. It uses the desktop controls when the build is for desktop and vice versa. 
+
+I tested this with basic movement controls and made it work with a little demo.
 
 
+## Unique Mechanic
 
 
 
