@@ -15,4 +15,5 @@ Dinsdag wil ik me inzetten in basic level design. Ik wil me verdiepen in de vers
 
 Woensdag wil ik verder inzetten op het combineren van mobile en PC. Ik heb hiervoor al een basic werkende demo. De bedoeling is dan om mijn progress in de game op desktop, over te zetten naar mobile en optimaal gebruik maken van de verschillende mogelijkheden die mobile biedt ten opzichte van desktop.
 
-Blending modes, moeilijke puzzles met die kleuren, helderheid, blurry sharp, colors inverten
+IN PLANNING STOPPEN
+_Blending modes, moeilijke puzzles met die kleuren, helderheid, blurry sharp, colors inverten_
