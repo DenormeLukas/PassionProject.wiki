@@ -27,4 +27,4 @@ Ik deed research naar Tilemapping en maakte ook een eerste basic demo hiermee. I
 
 Ik heb deze week veel stress gehad rondom dit project. Het vlot niet zoals ik had gehoopt en geraak hier moeilijk uit. Het vastzitten op de unieke mechanics houdt me tegen om echt progressie te maken binnen de game. 
 
-Dit weekend onderzoek ik verder de mogelijkheden van Post Processing in de hoop dat dit meer helderheid binnen mijn project zal creëren.
+Dit weekend onderzocht ik verder de mogelijkheden van Post Processing in de hoop dat dit meer helderheid binnen mijn project zal creëren. Ik kwam erachterr dat Post Processing niet werkte op de versie die ik gebruikte. Ik probeerde dus een nieuwe versie te downloaden. Hierdoor kan ik geen enkel project openen of maken. Ik hoop dit zo snel mogelijk te fixen
