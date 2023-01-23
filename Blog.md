@@ -15,3 +15,16 @@ Tijdens dit consult, op woensdag 11/01, werden meerdere dingen duidelijk:
 - Mijn concept was nog niet "diep" genoeg. De basis was er maar het miste iets. Een unieke mechanic bijvoorbeeld. Dit is iets waar ik nog steeds moeite mee heb. Ik hoop dan ook door onderzoek iets te vinden.
 
 Om een unieke touch/mechanic aan mijn game te geven besloot ik om verschillende mogelijkheden te onderzoeken. Ik kijk wat er mogelijk is op elk platform en hoe ik creatief gebruik maak van deze mogelijkheden. Na veel research is de unieke mechanic voor mij nog steeds wat onduidelijk.
+
+# Week 2
+
+Na de eerste week was het me op maandag 'gelukt' om unique mechanics te verzinnen. Deze kan je terug vinden in mijn research. Helaas werd op consult dinsdag verteld dat sommige van deze mechanics niet uniek genoeg waren en mijn game niet perse specialer zou maken.
+Wel was het idee van spelen met brightness en blending modes een goed vertrek punt. Ik besloot dan ook mij hier verder op te focussen.
+
+Doorheen de week werd geprobeerd om een demo, met de helderheid, werkende te krijgen. Dit werkte niet en de moed zakte wat in mijn schoenen. Om weer wat motivatie en progressie te voelen besloot ik om me de rest van de week voornamelijk te focussen op level design en looks voor de game. 
+
+Ik deed research naar Tilemapping en maakte ook een eerste basic demo hiermee. Ik maakte een spritesheet voor mijn karakter en implementeerde animaties bij het wandelen. 
+
+Ik heb deze week veel stress gehad rondom dit project. Het vlot niet zoals ik had gehoopt en geraak hier moeilijk uit. Het vastzitten op de unieke mechanics houdt me tegen om echt progressie te maken binnen de game. 
+
+Dit weekend onderzoek ik verder de mogelijkheden van Post Processing in de hoop dat dit meer helderheid binnen mijn project zal creëren.
