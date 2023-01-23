@@ -75,3 +75,19 @@ It was advised that I focused more on the idea of changing the brightness and pl
 This video shows how it is possible to change in-game brightness using Post Processing from the package manager. I will implement this in my current project.
 
 This video uses Post Processing. This doesn't work in my current Unity version. So I will update my editor and try to implement it.
+
+
+## Not touching colors
+
+A big mechanic in the game is that the player is unable to touch colors. I made a demo in which I checked which block the player was touching and the color of this block. If the color wasn't black, the player dies and gets teleported to the last checkpoint.
+
+This doesn't work when I want to use tilemapping. As tilemapping uses spritesheets and there isn't a color component to check. I had to find another way. One of the ways I found was to check which tile the player is touching and get an 'average' color of the pixels inside that tile. If the tile is black then the average color would return (0.001, 0.001, 0.001). So I made a script that if the average color r,g or b is higher than 0.001, the player dies, as it isn't black. 
+
+I used OnCollisionStay as this keeps checking the squares. I lose a bit of performance doing this but it is worth it as it checks the collisions all the time and gives more accurate feedback.
+
+
+## Stylising the game
+
+First of all I researched different ways to create a level and stumbled upon Tilemapping. A way to use spritesheets to design levels. You take elements from the spritesheets in the Tile palette and add them to the grid. This is a quick way to design levels.
+
+I made a spritesheet with basic building blocks and made a simple level design. Also adding obstacles like water which I used to test the touching color part.
