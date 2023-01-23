@@ -68,5 +68,8 @@ unfortunately it is not possible to acces brightness changes from the hardware. 
 
 I also liked the last idea  lot. "Acquiring" colors and using them in puzzles later.
 
+It was advised that I focused more on the idea of changing the brightness and playing with different blending modes. So I came up with multiple ideas to implement these.
 
+[Youtube video](https://www.youtube.com/watch?v=XiJ-kb-NvV4)
 
+This video shows how it is possible to change in-game brightness using Post Processing from the package manager. I will implement this in my current project.
