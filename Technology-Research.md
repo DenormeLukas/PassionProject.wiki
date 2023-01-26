@@ -168,3 +168,25 @@ After some more researched I discovered that I needed the Depth Of Field effect.
 By adding this effect I was able to make the blurriness-effect toggle when the player presses 'R'.
 
 My first two filters worked perfectly!
+
+
+## Fail/Death
+
+The player has multiple ways to die and restart the level.
+
+1. Touching color
+
+2. Touching spikes
+
+3. Falling down a whole
+
+4. ?
+
+
+The first one, not touching color. I implemented the same technique that I used in my previous project. Whenever the player is touching something which is not black, the level starts over. 
+Unless the screen is black by pressing E, than the player will just go over them instead of dying.
+
+The second one, not touching spikes. I used tags for this one. Every spike element has the tag "Spike". OnCollision I test if the item the player has collided with has that tag. If it does, the level starts over.
+Unless the screen is blurred by pressing R, than the player is able to stand on top or against the spikes. When the screen is blurred they can use the spikes as blocks to jump on.
+
+The last one, falling down. I solved this one fairly simple. As soon as the players y position is less than a certain treshold, the level resets. There is no filter which can save you from falling down. You will always have to jump.
