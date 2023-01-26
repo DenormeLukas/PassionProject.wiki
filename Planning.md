@@ -15,5 +15,11 @@ Dinsdag wil ik me inzetten in basic level design. Ik wil me verdiepen in de vers
 
 Woensdag wil ik verder inzetten op het combineren van mobile en PC. Ik heb hiervoor al een basic werkende demo. De bedoeling is dan om mijn progress in de game op desktop, over te zetten naar mobile en optimaal gebruik maken van de verschillende mogelijkheden die mobile biedt ten opzichte van desktop.
 
-IN PLANNING STOPPEN
-_Blending modes, moeilijke puzzles met die kleuren, helderheid, blurry sharp, colors inverten_
+
+Hierna ben ik overgestapt op een preciezere kalender op aanraden van Wouter.
+
+
+<img width="703" alt="asdfasdf" src="https://user-images.githubusercontent.com/71765753/214836467-1bd0c238-b166-489d-bcec-e2fe06d2349e.png">
+<img width="1609" alt="sdfsdf" src="https://user-images.githubusercontent.com/71765753/214836473-7f1aad28-fc42-4f14-83a1-6c590bd9994b.png">
+<img width="1604" alt="Untitled 2" src="https://user-images.githubusercontent.com/71765753/214836480-e4783383-b399-470a-93ad-93b2e6421c3f.png">
+
