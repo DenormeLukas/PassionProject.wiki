@@ -1,3 +1,5 @@
+_Je kunt gedetailleerdere problem solving en uitleg vinden onder technology research_
+
 # Week 1
 
 De eerste week diende voornamelijk om mijn concept op punt te zetten en onderzoek te doen naar mogelijke technologiën.
@@ -23,8 +25,8 @@ Wel was het idee van spelen met brightness en blending modes een goed vertrek pu
 
 Doorheen de week werd geprobeerd om een demo, met de helderheid, werkende te krijgen. Dit werkte niet en de moed zakte wat in mijn schoenen. Om weer wat motivatie en progressie te voelen besloot ik om me de rest van de week voornamelijk te focussen op level design en looks voor de game. 
 
-Ik deed research naar Tilemapping en maakte ook een eerste basic demo hiermee. Ik maakte een spritesheet voor mijn karakter en implementeerde animaties bij het wandelen. 
+Ik deed research naar Tilemapping en maakte ook een eerste basic demo hiermee. Ik maakte een spritesheet voor mijn karakter en implementeerde animaties bij het wandelen.
 
 Ik heb deze week veel stress gehad rondom dit project. Het vlot niet zoals ik had gehoopt en geraak hier moeilijk uit. Het vastzitten op de unieke mechanics houdt me tegen om echt progressie te maken binnen de game. 
 
-Dit weekend onderzocht ik verder de mogelijkheden van Post Processing in de hoop dat dit meer helderheid binnen mijn project zal creëren. Ik kwam erachterr dat Post Processing niet werkte op de versie die ik gebruikte. Ik probeerde dus een nieuwe versie te downloaden. Hierdoor kan ik geen enkel project openen of maken. Ik hoop dit zo snel mogelijk te fixen
+Dit weekend onderzocht ik verder de mogelijkheden van Post Processing in de hoop dat dit meer helderheid binnen mijn project zal creëren. Ik kwam erachterr dat Post Processing niet werkte op de versie die ik gebruikte. Ik probeerde dus een nieuwe versie te downloaden. Hierdoor kan ik geen enkel project openen of maken. Ik hoop dit zo snel mogelijk te fixen.
