@@ -129,3 +129,10 @@ It won't be easy to finish everything immediately. I like the concept of 'learni
 
 The game will consist of a tutorial and 3 levels, each level will be harder than the previous one. 
 
+
+## Cross platform
+
+The cross-platforming part doesn't change. I can use the same tactics and research from my previous concept.
+
+
+## Filters
