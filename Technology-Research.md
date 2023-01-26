@@ -190,3 +190,29 @@ The second one, not touching spikes. I used tags for this one. Every spike eleme
 Unless the screen is blurred by pressing R, than the player is able to stand on top or against the spikes. When the screen is blurred they can use the spikes as blocks to jump on.
 
 The last one, falling down. I solved this one fairly simple. As soon as the players y position is less than a certain treshold, the level resets. There is no filter which can save you from falling down. You will always have to jump.
+
+
+## Jumping
+
+The player only has one 'movement' control, jumping. This is very easy to implement. On mobile I chose for a simple tap on the screen, on desktop I chose the spacebar.
+
+This works perfectly, however, the player should not be able to jump when he/she is already in the air. So I decided to research how to prevent that.
+
+I found 3 major ways:
+
+1. [Raycasting](https://answers.unity.com/questions/563361/using-raycast-to-determine-if-player-is-grounded.html)
+
+One option is to use raycasting. Raycasting is sending a 'line' from a point into a certain direction with a certain length. If the line hits a collider, in this case the ground, it will return true. So we can set our isGrounded to whatever the raycast returns. This is a valid option but seemed a bit overkill for my game.
+
+2. Tags
+
+Another option is to check the tag of the object the player is colliding with. If the player is colliding with something, you check the tag, if the tag is "ground", the player is grounded. This seemed like a better option but still to much work. I would have to manually give tags to everything I consider as ground.
+
+
+3. [OnCollisionStay & OnCollisionExit](https://forum.unity.com/threads/detect-jump-only-if-isgrounded-true.472144/)
+
+After researching even further I stumbled upon this thread. In this thread there is an answer suggesting I could use CollisionEnter and CollisionExit. When the players enters a collision, it is most likely touching the ground. So isGrounded = true. I already have my collisions and colliders set up for my game, so this would be the most efficient way to tackle this problem.
+
+I will be using OnCollisionStay instead of Enter as this fits the rest of my project more. As long as the player is colliding with something the isGrounded value will return true. As soon as the player is not colliding (OnCollisionExit) the isGrounded will return false.
+
+Now all that was left to do was check the isGrounded before allowing the player to jump.
