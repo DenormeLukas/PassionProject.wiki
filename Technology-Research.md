@@ -98,11 +98,33 @@ I made a spritesheet with basic building blocks and made a simple level design. 
 
 After putting some work in I got this look.
 
-
-
+<img width="1680" alt="One" src="https://user-images.githubusercontent.com/71765753/214864158-e903b6cf-dd4a-41ac-ac0d-73014aad7634.png">
 
 
 
 # Research 2
 
 **This is where I decided to start over as I was stuck and nothing was working.**
+
+I decided to start over, kinda. The reasons for this you can find in my blog.
+
+
+## New idea
+
+The new idea is way more 'simple' to explain. I liked the idea of not being able to touch colors, so that is something I want to keep. The blending modes and the manipulation of the environment still is a great idea, I want to incorporate this as well.
+
+I won't be focusing on the story or solving puzzles. I will focus more on the learning curve of the game and the cool combinations. The game's flow is similar to that of "Geometry Dash". The player moves automatically at a constant speed which increases over time. The player can jump to avoid obstacles or prevent falling down. The basic idea is to make it to the end of the level.
+
+This in itself would be pretty boring and not much of a challenge to develop. That's where the environment manipulation comes in.
+
+By using different filters, the player can avoid certain objects as well. 
+
+The player can't touch color, but he/she can make the screen black, technically, the player is not touching colors and will survive going over them as long as the screen is black. Don't forget to turn it back on before you miss the next obstacle of course.
+
+The player can't touch te spikes, but he/she can make the screen blurry, technically, the spikes aren't 'sharp' anymore because of the blurry screen, so now the player can touch them and jump on top of them.
+
+The player will also be able to slow down time sometimes, this could make it easier to complete certain parts in the level. This obviously has a cool down.
+
+
+The game will consist of a tutorial and 3 levels, each level will be harder than the previous one. 
+
