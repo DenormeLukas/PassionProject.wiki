@@ -125,6 +125,7 @@ The player can't touch te spikes, but he/she can make the screen blurry, technic
 
 The player will also be able to slow down time sometimes, this could make it easier to complete certain parts in the level. This obviously has a cool down.
 
+It won't be easy to finish everything immediately. I like the concept of 'learning' a level, using muscle-memory to remember certain key combinations and to finish the level.
 
 The game will consist of a tutorial and 3 levels, each level will be harder than the previous one. 
 
