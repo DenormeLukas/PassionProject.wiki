@@ -74,8 +74,9 @@ It was advised that I focused more on the idea of changing the brightness and pl
 
 This video shows how it is possible to change in-game brightness using Post Processing from the package manager. I will implement this in my current project.
 
-This video uses Post Processing. This doesn't work in my current Unity version. So I will update my editor and try to implement it.
+After deleting my current Unity editor and installing a newer version, I discovered a lot of problems. I wasn't able to open any of my projects or even create a new one. 
 
+The package manager couldn't be located. So I decided to troubleshoot myself. Turns out that in order to update a project to the new editor version, Unity has to make a new package manager and add stuff to the libraries. I didn't have enough space on my disk which prevented this from working. I did a thorough clean of the files I don't need in order to change this. I also completely deleted Unity Hub, Unity and all the libraries. I wanted to reinstall everything from scratch in the newest version. This way I could be sure that I wouldn't encounter any more problems.
 
 ## Not touching colors
 
