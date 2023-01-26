@@ -78,6 +78,8 @@ After deleting my current Unity editor and installing a newer version, I discove
 
 The package manager couldn't be located. So I decided to troubleshoot myself. Turns out that in order to update a project to the new editor version, Unity has to make a new package manager and add stuff to the libraries. Apple has a good file protection system which prevented this from working. Turns out my firewall was blocking a lot of this installation, turning it off fixed the problem. I also completely deleted Unity Hub, Unity and all the libraries. I wanted to reinstall everything from scratch in the newest version. This way I could be sure that I wouldn't encounter any more problems.
 
+This is also the point where I decided to start over. You can find my further research under "Research 2"
+
 ## Not touching colors
 
 A big mechanic in the game is that the player is unable to touch colors. I made a demo in which I checked which block the player was touching and the color of this block. If the color wasn't black, the player dies and gets teleported to the last checkpoint.
@@ -86,9 +88,21 @@ This doesn't work when I want to use tilemapping. As tilemapping uses spriteshee
 
 I used OnCollisionStay as this keeps checking the squares. I lose a bit of performance doing this but it is worth it as it checks the collisions all the time and gives more accurate feedback.
 
+I use this in my second concept as well. See Research 2
 
 ## Stylising the game
 
 First of all I researched different ways to create a level and stumbled upon Tilemapping. A way to use spritesheets to design levels. You take elements from the spritesheets in the Tile palette and add them to the grid. This is a quick way to design levels.
 
 I made a spritesheet with basic building blocks and made a simple level design. Also adding obstacles like water which I used to test the touching color part.
+
+After putting some work in I got this look.
+
+
+
+
+
+
+# Research 2
+
+**This is where I decided to start over as I was stuck and nothing was working.**
