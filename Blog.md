@@ -103,3 +103,40 @@ Na veel progressie te maken op maandag en vol motivatie, ging ik terug volop aan
 Ik had nu 2 werkende filters en een idee voor clean look. Courier New, vierkantige wereld, simpel color palette. Ik besloot mijn eerste level te gaan ontwerpen met deze toevoegingen. Ik koos ervoor om te beginnen met een tutorial level. Dit maakt alles duidelijk aan de speler en zou ook voor mezelf duidelijkheid scheppen. Dit was een enorm succes vond ik zelf. Het begon echt op een game te lijken en was leuk om te spelen.
 
 Ik speelde 's avonds nog wat verder met level design en maakte een begin van een eerste niet-tutorial level. Ik voegde nog een kleine demo van een startscherm toe.
+
+## Woensdag
+
+Dit was voor mij terug een stressvolle dag. Het was terug tijd voor feedback. Ik was enorm benieuwd maar ook angstig om mijn keuzes voor te leggen. Het laat veranderen van idee, andere look and feel, ander basis concept. Het was een onzekerheid. Al snel werd duidelijk dat ik de juiste keuze had gemaakt. Wouter was akkoord met het veranderen van concept wanneer je muurvast zit. Ik kon ook veel meer laten zien dan ik voorheen kon, door de snelle progressie en veel motivatie. Het idee was al duidelijk maar nu werd de toepassing ervan ook duidelijk. De tutorial kon een goed beeld scheppen van hoe de game er kon gaan uitzien.
+
+Er werden nog enkele opmerkingen/tips meegegeven:
+
+- Ik werkte nu niet meer met tilemapping, aangezien dit me de vorige keer in de problemen heeft gebracht. Het werd me aangeraden dit toch nog een kans te geven of eventueel een alternatief te vinden.
+
+- Sound. Ik had nog 0 sound. Dit is een belangrijk element van een game en dus zeker een must-have voor mijn project.
+
+- De game lijkt qua basis mechanics op geometry dash. Veel games hebben deze stijl. Veel van die games maken gebruik van particle effects etc. Het werd mij aangeraden hier ook onderzoek naar te doen en deze eventueel toe te passen.
+
+- Het was voor mij nu enorm belangrijk om mijn doelen te beschrijven. Dit zou structuur brengen in mijn nieuwe project en zorgen dat ik niks over het hoofd zie.
+
+- Tenslotte waren er nog enkele tips ivm de blog en mijn onderzoek.
+
+
+_Ik besloot dus zoals gevraagd mijn **doelen** goed op te lijsten:_
+
+- Ik wou minimum 3 volledige levels hebben uitgewerkt, deze worden uiteraard moeilijker naarmate de speler progressie maakt in de game.
+
+- Ik heb nu 2 filters, ik had er graag minimum 3. Ook was er nu geen reden om de wazige filter af te zetten, hier wil ik iets op vinden.
+
+- Ik wil ook een power-up toevoegen. De game gaat sneller en sneller wat het moeilijker maakt. Ik wil dat de speler de optie heeft om te tijd te vertragen, dit sluit mooi aan bij het concept rondom het manipuleren van de omgeving en kan tactisch worden ingezet. Hiervoor zal een cooldown moeten worden voorzien.
+
+- Ik wil een simpele, duidelijke UI hebben met een interessant startscherm. Ik had op het startscherm graag een video van de game zelf.
+De UI moet overzichtelijk zijn en het mogelijk maken een level te kiezen etc.
+
+- Ik wil particle effects toevoegen. Bij het doodgaan van de speler, op de blokken die moeten ontweken worden en eventueel op het einde van een level
+
+- Op mobile wil ik de verschillende filters oproepen op een originele manier, liefst met gebruik van gestures.
+
+- Tenslotte had ik aan de hand van WebGL de game graag op een website gezet.
+
+
+
