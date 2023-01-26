@@ -136,3 +136,35 @@ The cross-platforming part doesn't change. I can use the same tactics and resear
 
 
 ## Filters
+
+I wanted to research this part well. As in my previous project this is where everything fell apart and I have my own research to blame.
+
+I researched different ways to add effects to the camera. One of the most common ways was making use of the Post Processing package. The same one I wanted to use previously. This didn't work previously because of the older version. So I wanted to make sure that I didn't forget something this time.
+
+[Post Processing Package](https://medium.com/geekculture/getting-started-with-post-processing-in-unity-67e7dfb4cab8)
+
+After some more research I found out that the Universal Render Pipeline (URP) had a built-in post processing v2. Which meant I wouldn't need to install any packages anymore. This seemed promising.
+
+[Post Processing in Universal Render Pipeline](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/integration-with-post-processing.html)
+
+I decided to have a look into the Universal Render Pipeline (URP). This is their own description:
+
+_The Universal Render Pipeline (URP) is a prebuilt Scriptable Render Pipeline, made by Unity. URP provides artist-friendly workflows that let you quickly and easily create optimized graphics across a range of platforms, from mobile to high-end consoles and PCs._
+
+This proves that it works cross-platform and that it is artist friendly. It allows the artist to easily adjust colors and lightning. Just what we needed!
+
+[Universal Render Pipeline (URP)](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@15.0/manual/index.html)
+
+**Filter implementation**
+
+By adding the volume component to the main camera I'm able to manipulate the end-result. I started by creating a script that turns the exposure to -10 when the player presses 'E' and turn it back to normal when it's pressed again.
+
+I had some struggles to implement the blur feature. There was no blur feature inside of the Volume component. None of the effects seemed to do it. 
+
+[Depth of field](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/post-processing-depth-of-field.html)
+
+After some more researched I discovered that I needed the Depth Of Field effect. This effect let's you change all types of stuff which a real camera has. This had a mode 'Gaussian' which is Gaussian blur. Exactly what I needed.
+
+By adding this effect I was able to make the blurriness-effect toggle when the player presses 'R'.
+
+My first two filters worked perfectly!
