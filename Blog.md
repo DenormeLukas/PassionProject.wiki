@@ -23,10 +23,21 @@ Om een unieke touch/mechanic aan mijn game te geven besloot ik om verschillende 
 Na de eerste week was het me op maandag 'gelukt' om unique mechanics te verzinnen. Deze kan je terug vinden in mijn research. Helaas werd op consult dinsdag verteld dat sommige van deze mechanics niet uniek genoeg waren en mijn game niet perse specialer zou maken.
 Wel was het idee van spelen met brightness en blending modes een goed vertrek punt. Ik besloot dan ook mij hier verder op te focussen.
 
-Doorheen de week werd geprobeerd om een demo, met de helderheid, werkende te krijgen. Dit werkte niet en de moed zakte wat in mijn schoenen. Om weer wat motivatie en progressie te voelen besloot ik om me de rest van de week voornamelijk te focussen op level design en looks voor de game. 
+Het manipuleren van de 'view' was een interessant gegeven.
+
+Doorheen de week werd geprobeerd om een demo, met de helderheid, werkende te krijgen. Alles wat ik probeerde liep dood en de moed zakte wat in mijn schoenen. Om weer wat motivatie en progressie te voelen besloot ik om me de rest van de week voornamelijk te focussen op level design en looks voor de game. Wat achteraf minder leek.
 
 Ik deed research naar Tilemapping en maakte ook een eerste basic demo hiermee. Ik maakte een spritesheet voor mijn karakter en implementeerde animaties bij het wandelen.
 
-Ik heb deze week veel stress gehad rondom dit project. Het vlot niet zoals ik had gehoopt en geraak hier moeilijk uit. Het vastzitten op de unieke mechanics houdt me tegen om echt progressie te maken binnen de game. 
+Ik heb deze week veel stress gehad rondom dit project. Het vlot niet zoals ik had gehoopt en geraak hier moeilijk uit. Het vastzitten op de unieke mechanics houdt me tegen om echt progressie te maken binnen de game. Ik heb ook het gevoel dat ik door deze blokkade me op de verkeerde dingen focus.
 
-Dit weekend onderzocht ik verder de mogelijkheden van Post Processing in de hoop dat dit meer helderheid binnen mijn project zal creëren. Ik kwam erachterr dat Post Processing niet werkte op de versie die ik gebruikte. Ik probeerde dus een nieuwe versie te downloaden. Hierdoor kan ik geen enkel project openen of maken. Ik hoop dit zo snel mogelijk te fixen.
+Dit weekend onderzocht ik verder de mogelijkheden van Post Processing in de hoop dat dit meer helderheid binnen mijn project zal creëren. 
+
+Na lang onderzoek kwam ik tot een conclusie. Post Processing, wat ik nodig had om de 'view' te manipulereen, werkte niet op mijn huidige versie. Ik moest dus een nieuwere editor installeren.
+
+Na het verwijderen van mijn unity editor en het installeren van een nieuwere versie, ontdekte ik nogal wat problemen. Eenmaal ik via Unity Hub een nieuwe editor had geïnstalleerd, werd het niet mogelijk om een project te openen of aan te maken.
+
+Er was geen toegang tot de package manager of er was geen aanwezig. Na het kijken in de libraries zag ik dat er geen aanwezig was. Na lang hierop vast te zitten werd het probleem duidelijk. Meerdere mensen hadden dit voorgehad. Installeren via Unity Hub is niet altijd even volledig + worden veel dingen intern door Apple geblokkeerd. 
+
+Ik las dat het tijdelijk afzetten van je firewall hiervoor een oplossing kon zijn. Dit bleek gelukkig het probleem voor mij op te lossen en kon ik weer verder.
+
