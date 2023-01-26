@@ -108,7 +108,7 @@ Ik speelde 's avonds nog wat verder met level design en maakte een begin van een
 
 Dit was voor mij terug een stressvolle dag. Het was terug tijd voor feedback. Ik was enorm benieuwd maar ook angstig om mijn keuzes voor te leggen. Het laat veranderen van idee, andere look and feel, ander basis concept. Het was een onzekerheid. Al snel werd duidelijk dat ik de juiste keuze had gemaakt. Wouter was akkoord met het veranderen van concept wanneer je muurvast zit. Ik kon ook veel meer laten zien dan ik voorheen kon, door de snelle progressie en veel motivatie. Het idee was al duidelijk maar nu werd de toepassing ervan ook duidelijk. De tutorial kon een goed beeld scheppen van hoe de game er kon gaan uitzien.
 
-Er werden nog enkele opmerkingen/tips meegegeven:
+**_Er werden nog enkele opmerkingen/tips meegegeven:_**
 
 - Ik werkte nu niet meer met tilemapping, aangezien dit me de vorige keer in de problemen heeft gebracht. Het werd me aangeraden dit toch nog een kans te geven of eventueel een alternatief te vinden.
 
@@ -121,7 +121,7 @@ Er werden nog enkele opmerkingen/tips meegegeven:
 - Tenslotte waren er nog enkele tips ivm de blog en mijn onderzoek.
 
 
-_Ik besloot dus zoals gevraagd mijn **doelen** goed op te lijsten:_
+**_Ik besloot dus zoals gevraagd mijn **doelen** goed op te lijsten:_**
 
 - Ik wou minimum 3 volledige levels hebben uitgewerkt, deze worden uiteraard moeilijker naarmate de speler progressie maakt in de game.
 
