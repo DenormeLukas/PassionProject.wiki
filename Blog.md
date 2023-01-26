@@ -82,3 +82,24 @@ Ik begon een nieuw project met dezelfde basis regels. De speler kon geen kleur a
 
 Ik ga vanaf nu dus voor een arcade, muscle memory game. Die de speler op een andere manier uitdaagt. Een clean look & feel die me niet afleidt van mijn doelen EN uiteraard werkende mechanics.
 
+
+# Week 3
+
+## Maandag
+
+Het was zover. Tijd om grotendeels te herbeginnen. In plaats van dat dit me angstig maakte, gaf het me veel motivatie. Ik had er weer zin in. Ik wist dat ik dit project terug moest oppikken en deze aanpassing gaf me die motivatie.
+
+Ik begon nu met goed onderzoek te doen vóór ik iets besliste, om te voorkomen dezelfde fouten te maken. Beginnende met uiteraard, de blending modes etc. Voor dit soort toepassingen (helderheid, blurry, color grading, ...) werd de URP aangeraden. (Universal Rendering Pipeline). Deze was beschikbaar als template voor je project in de nieuwere editors van Unity.
+
+Ik besloot hiervoor te kiezen. Ik kreeg binnen het uur mijn eerste filter, het 'licht doven', werkende. Met de juiste Unity-versie en de juiste Rendering Pipeline lukte het me dan toch om een proof of concept te maken.
+
+Ik was enorm gemotiveerd en voegde meteen de andere basis mechanics toe. Player controls, het niet mogen aanraken van kleuren en ik voegde nog nieuwe sprites toe zoals 'spikes'. Deze moeten ook worden ontweken en zorgen voor meerdere mogelijkheden met filters.
+
+
+## Dinsdag
+
+Na veel progressie te maken op maandag en vol motivatie, ging ik terug volop aan de slag. Ik voegde een 2e filter toe. Het wazig maken van je scherm. Dit zorgt voor nog meer unieke controls. De 'spikes' zijn opeens niet meer 'scherp' door het wazige scherm en kunnen dus aangeraakt worden zolang het scherm wazig is. Ik voegde deze mechanic toe en de detectie ervan.
+
+Ik had nu 2 werkende filters en een idee voor clean look. Courier New, vierkantige wereld, simpel color palette. Ik besloot mijn eerste level te gaan ontwerpen met deze toevoegingen. Ik koos ervoor om te beginnen met een tutorial level. Dit maakt alles duidelijk aan de speler en zou ook voor mezelf duidelijkheid scheppen. Dit was een enorm succes vond ik zelf. Het begon echt op een game te lijken en was leuk om te spelen.
+
+Ik speelde 's avonds nog wat verder met level design en maakte een begin van een eerste niet-tutorial level. Ik voegde nog een kleine demo van een startscherm toe.
