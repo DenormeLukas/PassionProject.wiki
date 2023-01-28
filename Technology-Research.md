@@ -110,6 +110,7 @@ I decided to start over, kinda. The reasons for this you can find in my blog.
 
 
 I needed to put this project on github as well, something I didn't think of before. I used the following tutorial to do that.
+
 [Github Unity tutorial](https://unityatscale.com/unity-version-control-guide/how-to-setup-unity-project-on-github/)
 
 ## New idea
