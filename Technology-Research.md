@@ -109,6 +109,9 @@ After putting some work in I got this look.
 I decided to start over, kinda. The reasons for this you can find in my blog.
 
 
+I needed to put this project on github as well, something I didn't think of before. I used the following tutorial to do that.
+[Github Unity tutorial](https://unityatscale.com/unity-version-control-guide/how-to-setup-unity-project-on-github/)
+
 ## New idea
 
 The new idea is way more 'simple' to explain. I liked the idea of not being able to touch colors, so that is something I want to keep. The blending modes and the manipulation of the environment still is a great idea, I want to incorporate this as well.
@@ -216,3 +219,5 @@ After researching even further I stumbled upon this thread. In this thread there
 I will be using OnCollisionStay instead of Enter as this fits the rest of my project more. As long as the player is colliding with something the isGrounded value will return true. As soon as the player is not colliding (OnCollisionExit) the isGrounded will return false.
 
 Now all that was left to do was check the isGrounded before allowing the player to jump.
+
+
