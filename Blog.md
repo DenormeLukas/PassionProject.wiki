@@ -180,3 +180,4 @@ Nu ik een afgewerkte tutorial en eerste level had werd het ook tijd om de UI 90%
 
 Ik voegde ook het 'unlock-systeem' toe. De speler kan nu enkel levels selecteren op basis van welke hij/zij al heeft voltooid.
  
+Tenslotte wilde ik deze aanpassing testen op Mobile. Dit lukt niet omdat de build constant failed. Ik probeer dit uiteraard op te lossen maar het is me nog niet gelukt.
