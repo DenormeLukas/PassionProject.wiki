@@ -222,6 +222,27 @@ I will be using OnCollisionStay instead of Enter as this fits the rest of my pro
 Now all that was left to do was check the isGrounded before allowing the player to jump.
 
 
+## Particle Effects / Death Animation
+
+I wanted to incorporate something I hadn't used before, particle effects.
+
+[Unity Docs Particle Effect](https://docs.unity3d.com/Manual/ParticleSystems.html)
+
+I knew this would be a challenge but worth the while, because it does add a lot of character to a game. I decided to experiment making a "Death Animation" for my player, the cube. When the player dies I wanted it to look like the cube got destroyed into little pieces. This would give the player feedback that he/she has died and will obviously look cool.
+
+I started to play around using the Particle Effect but didn't get the result I wanted. I tweaked some of the properties and when the player dies I let those particles "Play" at the position of the player when dead. But the particles were a constant stream of meshes coming out of that position. I wanted it to be a fixed amount of particles that fell down. 
+
+[Particle Bursts](https://docs.unity3d.com/ScriptReference/ParticleSystem.Burst.html)
+
+That's when I stumbled upon Particle Bursts. This would allow me to create a burst, with a fixed or random number of particles, that emits them all at the same time. Instead of the constant stream of particles I had previously. This worked very well. 
+
+I wanted it to feel and look natural, the particles shouldn't be too bouncy, not too fast, not too slow. So I sat down and played with the different settings and properties until it looked good to me.
+
+Now, when the player dies, the sprite renderer gets disabled, hiding the player. It emits the particle burst, giving the illusion that the cube broke down in to little pieces. After 2 seconds, allowing for the player to see the particle effect, the current scene gets reload and the player can try again.
+
+I chose for this instead of a restart button as it fits the project. I want the player to learn the levels and create muscle-memory. By restarting the level by itself, it provides a fast-paced play experience that fits my game.
+
+
 ## Slowing down time 
 
 As said before I want to allow the player to manipulate time as well. I want to add a mechanic which slows down time for a certain amount of time.
