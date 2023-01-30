@@ -106,7 +106,7 @@ After putting some work in I got this look.
 
 **This is where I decided to start over as I was stuck and nothing was working.**
 
-I decided to start over, kinda. The reasons for this you can find in my blog.
+I decided to start over, kinda. The reasons for this are available in my blog.
 
 
 I needed to put this project on github as well, something I didn't think of before. I used the following tutorial to do that.
