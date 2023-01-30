@@ -266,3 +266,14 @@ I used this loading bar tutorial as a base for this visual cooldown. I adjusted 
 [Styling of slider](https://www.youtube.com/watch?v=djpQVauAeDQ)
 
 I used this tutorial to style my slider.
+
+
+## SFX & Music
+
+Every game needs sound, it adds a lot to the experience and otherwise it would feel akward. So I decided to add a different track to every level and add sound effects to jumping and dying.
+
+[Unity Audio](https://docs.unity3d.com/ScriptReference/AudioSource.html)
+
+Adding sounds in Unity is fairly easy. Adding an AudioSource to your scene. For the background music you can choose to play on awake and make it loop. 
+
+In regard to the SFX, it's pretty simple as well. The AudioSources are easily accesible via script, all I had to do was to add "SoundX.Play()" in the jump and die functions.
