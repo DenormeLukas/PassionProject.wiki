@@ -179,5 +179,7 @@ Ik besliste ook dat de speler enkel de andere levels kan spelen door de voorafga
 Nu ik een afgewerkte tutorial en eerste level had werd het ook tijd om de UI 90% af te werken. Enige toevoeging die ik nog wil zien is een loopende video van de game op de achtergrond van de UI. Om de speler zo warm te krijgen voor het spel.
 
 Ik voegde ook het 'unlock-systeem' toe. De speler kan nu enkel levels selecteren op basis van welke hij/zij al heeft voltooid.
+
+Last but not least, werd er voor elk level een achtergrond lied gekozen en werden er geluidseffecten toegevoegd bij bv. het springen en sterven van de speler. Dit heeft me ook een nieuw doel gegeven. Een optie om zowel SFX als muziek volume te kunnen bepalen.
  
 Tenslotte wilde ik deze aanpassing testen op Mobile. Dit lukt niet omdat de build constant failed. Ik probeer dit uiteraard op te lossen maar het is me nog niet gelukt.
