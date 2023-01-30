@@ -240,4 +240,8 @@ At the moment the player is unaware of this cooldown. So I needed to add a visua
 
 [Tutorial loading bar](https://www.youtube.com/watch?v=UCAo-uyb94c)
 
-I used this loading bar tutorial as a base for this visual cooldown.
+I used this loading bar tutorial as a base for this visual cooldown. I adjusted the code and implemented it into my project. It starts with the slider filled, no cooldown. When the player uses the slow down mechanic, the slider is set back to zero and starts filling up again. When the slider is full, the cooldown is set to false.
+
+[Styling of slider](https://www.youtube.com/watch?v=djpQVauAeDQ)
+
+I used this tutorial to style my slider.
