@@ -138,5 +138,45 @@ De UI moet overzichtelijk zijn en het mogelijk maken een level te kiezen etc.
 
 - Tenslotte had ik aan de hand van WebGL de game graag op een website gezet.
 
+## Donderdag
 
+Op donderdag werd er onderzoek gedaan naar UI. Ik wil deze ook graag zo simpel mogelijk houden. De look&feel van de game is dan ook simplistisch. Ik had hier al ervaring mee dankzij mijn bachelor proef dus veel onderzoek diende er niet te gebeuren. Ik maakte enkele werkende tests en besloot de UI later af te werken wanneer elke optie in de UI beschikbaar is.
 
+Verder werd er verder gewerkt aan level design. Ik heb de tilemapping techniek geprobeerd maar deze werkte weer niet met het testen of er al dan niet kleur aanwezig is. Dus ik besloot om met sprites te werken maar wel met een grid binnen Unity. Op die manier blijven de afstand voor sprongen etc gelijk. 
+
+Voor de rest werd er hier en daar nog wat aanpassing gedaan maar geen grote toevoegingen.
+
+## Vrijdag
+
+Vrijdag heb ik me gefocust op animaties van mijn karakter/kubus. Het is en blijft een kubus, dus veel valt er niet aan te passen. Waar ik wel in geïnteresseerd was en hier ook naar werd gehint op consult, was het gebruik maken van een particle system. Een particle system maakt het mogelijk om kleine particles te genereren en hier kunnen leuke animaties uit komen.
+
+Ik besloot om mijn karakter visueel te laten stuk gaan wanneer de kubus sterft. Ik deed onderzoek naar particle system en implementeerde dit in mijn game. Het karakter word niet meer gerenderd als hij sterft een in de plaats van het karakter wordt op de laatste positie een particle burst geactiveerd. Dit creëert de illusie dat de kubus gebroken is in allerlei kleinere stukken.
+
+Het heeft me veel tijd gekost om met de instellingen van de particles te spelen. Ik wou dat het klopte en er niet onnatuurlijk uitzag. Na veel tweaken van o.a gravity, velocity etc, is het me gelukt om een realistisch beeld te krijgen van brokstukken.
+
+Hier ben ik zelf zeer tevreden over.
+
+## Zaterdag
+
+Zaterdag realiseerde ik me dat ik iets over het hoofd had gezien. Het plaatsen van mijn project op github. Ik had nog nooit eerder een Unity project op github geplaatst. 
+
+Ik heb een tutorial gevolgd die het mogelijk maakt te pushen naar github via de Terminal, met de juiste .gitignore voor Unity.
+
+[Tutorial Github Unity](https://unityatscale.com/unity-version-control-guide/how-to-setup-unity-project-on-github/)
+
+Verder werden er nog aanpassingen gedaan aan de blur filter. Ik had als feedback gekregen dat deze nog niet 'wazig' genoeg was. Na wat spelen merkte ik dat "Bokeh", het simuleren van een camera lens, meer wazigheid kon bieden dan de "Gaussian blur". Jammer genoeg blijft er wel een limiet zitten op hoe wazig het kan worden. Dit limiet heb ik bereikt. 
+
+## Maandag
+
+Vandaag voegde ik een laatste nieuwe mechanic toe. De slow-motion mechanic. Ik wou het concept van je speelveld manipuleren nog iets breder maken, dit was ook 1 van mijn vooropgestelde doelen. Niet enkel het manipuleren van het zicht maar ook van de tijd. Deze mechanic mocht echter niet misbruikt worden, dus besloot ik er een cooldown op te steken. Op die manier kan de speler de tijd maar om de x aantal seconden vertragen.
+
+Dit werd ook toegevoegd aan de tutorial zodat de speler leert hoe hij/zij met deze mechanic aan de slag kan. Het tutorial level werd dus eigenlijk afgewerkt.
+
+Verder werd het eerste level volledig afgewerkt. Ik heb me hierbij voornamelijk gefocust op de leercurve. Het is niet de bedoeling dat de speler het level in 1 keer uitspeelt. Ik hou van het concept om dingen van buiten te leren. Al spelend dient de speler het level te leren en zo te onthouden wat er aankomt, op die manier maak je telkens meer en meer progressie binnen het level terwijl je muscle-memory creëert. Ik wou het eerste level natuurlijk niet te moeilijk maken dus deze is relatief snel te leren.
+
+Ik besliste ook dat de speler enkel de andere levels kan spelen door de voorafgaande levels te voltooien. Dit zorgt voor een gevoel van progressie en een doel om naar te streven, namelijk alle levels te voltooien.
+
+Nu ik een afgewerkte tutorial en eerste level had werd het ook tijd om de UI 90% af te werken. Enige toevoeging die ik nog wil zien is een loopende video van de game op de achtergrond van de UI. Om de speler zo warm te krijgen voor het spel.
+
+Ik voegde ook het 'unlock-systeem' toe. De speler kan nu enkel levels selecteren op basis van welke hij/zij al heeft voltooid.
+ 
