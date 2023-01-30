@@ -222,3 +222,22 @@ I will be using OnCollisionStay instead of Enter as this fits the rest of my pro
 Now all that was left to do was check the isGrounded before allowing the player to jump.
 
 
+## Slowing down time 
+
+As said before I want to allow the player to manipulate time as well. I want to add a mechanic which slows down time for a certain amount of time.
+
+I did this by using the Time.timeScale from Unity.
+
+[Time.timeScale](https://docs.unity3d.com/ScriptReference/Time-timeScale.html)
+
+By changing this value we can change how fast time passes by, with 1.0 being the normal time scale. To make the game go slower I change this value to 0.5 at the moment. Which is twice slower than the normal time. 
+
+I added this to the "T"-key. Every time the player presses T, the time will slow down for x amount of seconds. 
+
+I don't want the player to abuse this mechanic, so I decided to have a cooldown feature. The player will only be able to use the mechanic once every x seconds. I did this by adding a boolean called coolDown. When the coolDown is false, the player is able to slow down time. After that the cooldown is set to true, making sure the player can't press it again. I use an invoke to put the boolean value back to false after x amount of time.
+
+At the moment the player is unaware of this cooldown. So I needed to add a visual representation for it.
+
+[Tutorial loading bar](https://www.youtube.com/watch?v=UCAo-uyb94c)
+
+I used this loading bar tutorial as a base for this visual cooldown.
