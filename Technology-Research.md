@@ -276,4 +276,18 @@ Every game needs sound, it adds a lot to the experience and otherwise it would f
 
 Adding sounds in Unity is fairly easy. Adding an AudioSource to your scene. For the background music you can choose to play on awake and make it loop. 
 
-In regard to the SFX, it's pretty simple as well. The AudioSources are easily accesible via script, all I had to do was to add "SoundX.Play()" in the jump and die functions.
+In regard to the SFX, it's pretty simple as well. The AudioSources are easily accessible via script, all I had to do was to add "SoundX.Play()" in the jump and die functions.
+
+
+## Mobile build kept failing
+
+After adding all these improvements, I wanted to test them out on my IOS/Mobile build. Unfortunately this didn't go as expected. I kept getting this error.
+
+`Exception: Unity.IL2CPP.Building.BuilderFailedException: Build failed with 0 successful nodes and 0 failed ones
+Error: Internal build system error. Backend exited with code 2.`
+
+This was confusing to me at first. I had some untracked meta files for one of my packages. I decided to delete this package, post processing v2, as I used the build-in version from the URP (Universal Render Pipeline). This fixed the meta files issue but still threw the previous error.
+
+[Solution thread](https://issuetracker.unity3d.com/issues/il2cpp-ios-build-fails-when-building-on-a-different-machine-slash-user-due-to-il2cppbuildcache-caching)
+
+After researching the problem, I found the solution. Deleting the Il2cppBuildCache folder in Library directory in the Unity project worked for me. After doing that I built the application and was able to open it.
