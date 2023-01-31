@@ -319,3 +319,20 @@ This is a better solution because this only compiles the code necessary, which A
 [Application.platform vs Conditional](https://answers.unity.com/questions/286810/applicationplatform-vs-if-.html)
 
 [Recommended way](https://answers.unity.com/questions/238667/detect-if-running-on-mobile-vs-desktop.html)
+
+This would look like this in my code: 
+`
+#if UNITY_EDITOR || UNITY_STANDALONE || UNITY_WEBPLAYER
+
+//Code for desktop
+
+#elif UNITY_IOS || UNITY_ANDROID
+         
+//Code for mobile
+         
+#endif 
+`
+
+Creating the jumping for mobile was fairly easy. As the player moves by itself I decided to detect any touch as a jump, so the player can touch anywhere on the screen to touch, also eliminating the problem of left-handed vs right-handed people.
+
+I just check if the TouchCount, which tracks how much fingers are touching the screen, is more than one. If so, and the player isGrounded, the player is allowed to jump!
