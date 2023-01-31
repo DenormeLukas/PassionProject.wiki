@@ -321,8 +321,7 @@ This is a better solution because this only compiles the code necessary, which A
 [Recommended way](https://answers.unity.com/questions/238667/detect-if-running-on-mobile-vs-desktop.html)
 
 This would look like this in my code: 
-`
-#if UNITY_EDITOR || UNITY_STANDALONE || UNITY_WEBPLAYER
+`#if UNITY_EDITOR || UNITY_STANDALONE || UNITY_WEBPLAYER
 
 //Code for desktop
 
@@ -330,8 +329,7 @@ This would look like this in my code:
          
 //Code for mobile
          
-#endif 
-`
+#endif`
 
 Creating the jumping for mobile was fairly easy. As the player moves by itself I decided to detect any touch as a jump, so the player can touch anywhere on the screen to touch, also eliminating the problem of left-handed vs right-handed people.
 
