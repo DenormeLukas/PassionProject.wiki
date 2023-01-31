@@ -321,6 +321,7 @@ This is a better solution because this only compiles the code necessary, which A
 [Recommended way](https://answers.unity.com/questions/238667/detect-if-running-on-mobile-vs-desktop.html)
 
 This would look like this in my code: 
+
 `#if UNITY_EDITOR || UNITY_STANDALONE || UNITY_WEBPLAYER
 
 //Code for desktop
