@@ -291,3 +291,31 @@ This was confusing to me at first. I had some untracked meta files for one of my
 [Solution thread](https://issuetracker.unity3d.com/issues/il2cpp-ios-build-fails-when-building-on-a-different-machine-slash-user-due-to-il2cppbuildcache-caching)
 
 After researching the problem, I found the solution. Deleting the Il2cppBuildCache folder in Library directory in the Unity project worked for me. After doing that I built the application and was able to open it.
+
+## Mobile controls
+
+Adding mobile controls is obviously necessary. As there are no E, R or T keys on touchscreen. Preferably we would use the devices capabilities, being touch screen and gestures, to it's advantages.
+
+I started by checking the best and most used practise to check which functions to use depending on the build. If it's a mobile build it should use the mobile controls and vice versa.
+
+`        if (Application.platform == RuntimePlatform.Android || Application.platform == RuntimePlatform.IPhonePlayer)
+        {
+            //Code for mobile here
+        }
+`
+
+This is what I found being a way of achieving this. The if-statement checks if it's mobile and uses the corresponding controls. If it's not, it uses the other available controls which is PC.
+
+[Application.platform](https://docs.unity3d.com/ScriptReference/Application-platform.html)
+
+However there is an other option that is worth looking at.
+
+[Conditional Compilation](https://docs.unity3d.com/Manual/PlatformDependentCompilation.html)
+
+Unity’s support for the C# language includes the use of directives, which allow you to selectively include or exclude code from compilation, based on whether certain scripting symbols are defined or not defined.
+
+This is a better solution because this only compiles the code necessary, which Application.platform doesn't do. This protects the code from throwing errors in code that is not even needed on that platform.
+
+[Application.platform vs Conditional](https://answers.unity.com/questions/286810/applicationplatform-vs-if-.html)
+
+[Recommended way](https://answers.unity.com/questions/238667/detect-if-running-on-mobile-vs-desktop.html)
