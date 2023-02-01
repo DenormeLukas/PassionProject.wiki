@@ -138,6 +138,12 @@ The game will consist of a tutorial and 3 levels, each level will be harder than
 
 The cross-platforming part doesn't change. I can use the same tactics and research from my previous concept.
 
+### WebGL
+
+[WebGL upload](https://learn.unity.com/tutorial/how-to-publish-for-webgl#)
+
+I followed this tutorial to publish my game using WebGL. I decided on Simmer.io because this let's me embed the game in my portfolio later.
+
 
 ## Filters
 
