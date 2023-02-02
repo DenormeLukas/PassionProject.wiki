@@ -183,3 +183,17 @@ Ik voegde ook het 'unlock-systeem' toe. De speler kan nu enkel levels selecteren
 Last but not least, werd er voor elk level een achtergrond lied gekozen en werden er geluidseffecten toegevoegd bij bv. het springen en sterven van de speler. Dit heeft me ook een nieuw doel gegeven. Een optie om zowel SFX als muziek volume te kunnen bepalen.
  
 Tenslotte wilde ik deze aanpassing testen op Mobile. Dit lukt niet omdat de build constant failed. Ik probeer dit uiteraard op te lossen maar het is me nog niet gelukt.
+
+
+## Dinsdag
+
+De build bleef falen omdat er een fout was met libil2cpp. Eenmaal ik deze folder verwijderde kon ik wel opnieuw een build doen. Er werd gewerkt aan de controls voor op mobile. Ik koos hierbij voor swipe-gestures ipv de button triggers op desktop. Dit was niet altijd even simpel maar ik ben er toch in geslaagd. Er werd voornamelijk veel geplay-test en aangepast. Kleine bugs werden eruit gehaald en de ervaring iets verbeterd hierdoor. Ook werden de laatste 2 levels gemaakt en toegevoegd, telkens iets moeilijker dan de vorige
+
+'S avonds bereidde ik me voor op de pitch van morgen.
+
+
+## Woensdag
+
+In de ochtend werd WebGL onderzocht. Ik installeerde de WebGL build support. Volgde een tutorial (te vinden onder technology research) van Unity zelf om dit te bereiken. Ik koos ervoor om de game online te zetten via een platform die dit mogelijk maakt. Zo kan de jury mijn game ook uit testen.
+
+Ver
