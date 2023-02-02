@@ -196,4 +196,16 @@ De build bleef falen omdat er een fout was met libil2cpp. Eenmaal ik deze folder
 
 In de ochtend werd WebGL onderzocht. Ik installeerde de WebGL build support. Volgde een tutorial (te vinden onder technology research) van Unity zelf om dit te bereiken. Ik koos ervoor om de game online te zetten via een platform die dit mogelijk maakt. Zo kan de jury mijn game ook uit testen.
 
-Ver
+Verder werd de pitch nog meer voorbereid. Er werden slides gemaakt en geoefend op de pitch zelf.
+
+In de namiddag werd er goeie feedback ontvangen over de pitch.
+
+- Bronvermelding was erg belangrijk, die was nu nog niet aanwezig
+
+- Er moet een live-demo worden gegeven van alle 3 mijn eindresultaten (WebGL, Desktop, Mobile) zodat alles duidelijk word. Idealiter kan de game ook gespeeld worden door de jury.
+
+- Ook tutorials die gebruikt werden mogen worden vermeld.
+
+In de namiddag werden alle laatste foutjes in de game opgelost. Er werd een showcase video gemaakt die uitlegt in trailervorm wat de game is en hoe die wordt gespeeld. Met de originele background-muziek van ingame en een snel gevoel zoals de game zelf.
+
+Tenslotte werden de pitch slides aangepast waar nodig en verder geoefend voor de pitch van morgen.
